@@ -42,8 +42,7 @@ kt cloud TECH UP 1기 실무 통합 프로젝트 5팀 오!예! 개발 그룹 Org
 | Repository | Description | Part |
 | :--- | :--- | :--- |
 | [`front`](https://github.com/pain22value/front) | 사용자 인터페이스 및 클라이언트 로직 | Frontend |
-| [`auth-server`](https://github.com/pain22value/auth-server) | OAuth2 & JWT 기반 통합 인증 및 권한 관리 서버 | Backend |
-| [`payment-server`](https://github.com/pain22value/payment-server) | 외부 결제 API 연동 및 결제 트랜잭션 무결성 관리 서버 | Backend |
+| [`back`](https://github.com/pain22value/auth-server) | 핵심 API 및 비즈니스 로직 | Backend |
 
 <br>
 
